@@ -17,10 +17,7 @@ include "header.php";
 <section id="endowment-gift" class="site-width">
   <h2>A Gift from the Heart</h2>
   <div class="text">
-    In 2018, dedicated CEKF supporters Michael and Jeanne Schmitz, made a significant commitment of $500,000 to establish The Joey Schmitz & Charlie Kubly Endowment Fund. Like their dear friends, Billie and the late Dr. Michael Kubly, the Schmitzes also lost a beloved son, Joey, to depression and suicide. The endowment fund memorializes both young men by establishing a consistent source of future investment income to support the mission and grant-making of The Charles E. Kubly Foundation. Since this fund was established the Foundation was able to match their extremely generous gift and now is valued at approximately $1 million.<br>
-    <br>
-
-    Jeanne Schmitz passed away in early 2019. As we remember her, we appreciate not only the foresight that Mike and Jeanne demonstrated in making this gift but their deep compassion for those struggling with depression.
+    In 2018, dedicated CEKF supporters Michael and Jeanne Schmitz, made a significant commitment of $500,000 to establish The Joey Schmitz & Charlie Kubly Endowment Fund. Like their dear friends, Billie and the late Dr. Michael Kubly, the Schmitzes also lost a beloved son, Joey, to depression and suicide. The endowment fund memorializes both young men by establishing a consistent source of future investment income to support the mission and grant-making of The Charles E. Kubly Foundation. Since this fund was established the Foundation was able to match their extremely generous gift and now is valued at approximately $1 million.
   </div>
 
   <a href="legacy-giving.php" class="legacy-link">

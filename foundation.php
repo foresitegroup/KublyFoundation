@@ -186,7 +186,10 @@ include "header.php";
     </div>
 
     <div class="right">
-      <h3>Executive Director & Business Manager:</h3> <strong>Kris Rick</strong>, 414.477.9959, <?php email("krick@charlesekublyfoundation.org"); ?><br>
+      <h3>Executive Director:</h3> <strong>Patrick Cronin</strong>, 262.302.6759, <?php email("pcronin@cekf.org"); ?><br>
+      <br>
+
+      <h3>Business Manager:</h3> <strong>Kris Rick</strong>, 414.477.9959, <?php email("krick@cekf.org"); ?><br>
       <br>
 
       <h3>Board of Directors:</h3>
@@ -223,15 +226,14 @@ include "header.php";
       <br>
 
       <h3>Young Leaders Council:</h3>
+      <strong>Madison Cornwell</strong>
       <strong>Augie Fritz</strong>
       <strong>Colin Fritz</strong>
       <strong>Michaela Fritz</strong>
-      <strong>Katie Frommelt Walsh</strong>
+      <strong>Sidney Fritz</strong>
       <strong>Adam Karnes</strong>
-      <strong>Bridget Kelley</strong>
-      <strong>Gen Klinker</strong>
+      <strong>Kennedy Pettengill</strong>
       <strong>Conor Quick</strong>
-      <strong>Jack Walsh</strong>
     </div>
   </div>
 </section>

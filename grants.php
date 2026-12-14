@@ -61,10 +61,10 @@ include "header.php";
         Contact our Executive Director by telephone to generally discuss your grant request and these guidelines or send a Letter of Inquiry. We encourage you to do this well in advance of our deadline. Grants that have been sent in without a previous discussion with the ED will not be accepted.<br>
 
         <div class="bluetext long-string">
-          Kris Rick<br>
+          Patrick Cronin<br>
           Executive Director<br>
-          <?php email("krick@cekf.org"); ?><br>
-          (414) 477-9959
+          <?php email("pcronin@cekf.org"); ?><br>
+          (262) 302-6759
         </div>
       </li>
       <li>Receive an invitation to submit a formal grant request</li>
